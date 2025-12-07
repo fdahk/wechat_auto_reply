@@ -2,6 +2,12 @@
 微信自动回复
 基于 WeChatFerry 实现微信消息监听和关键词自动回复
 推荐微信版本:3.9.11.25 或 3.9.12.17
+# WeChatFerry - 微信Hook库
+# 版本对应关系（必须匹配，否则无法运行）：
+#   wcferry 39.3.x  -> 微信 3.9.11.25 或 3.9.12.17
+#   wcferry 39.2.x  -> 微信 3.9.10.27
+#   wcferry 39.0.x  -> 微信 3.9.2.23
+# 微信历史版本下载: https://github.com/tom-snow/wechat-windows-versions
 
 功能：
 - 支持精确匹配和包含匹配两种关键词匹配方式

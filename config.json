@@ -1,0 +1,41 @@
+{
+    "rules": [
+        {
+            "keyword": "明天打卡",
+            "reply": "1",
+            "match_type": "contains",
+            "enabled": true
+        },
+        {
+            "keyword": "明天打卡",
+            "reply": "1",
+            "match_type": "exact",
+            "enabled": true
+        }
+    ],
+    "settings": {
+        "enable_private_chat": false, // 是否启用私聊回复
+        "enable_group_chat": true, // 是否启用群聊回复
+        "group_need_at": false, // 群聊是否需要@才回复
+        "reply_delay_min": 0.0, // 随机延迟回复的最小时间
+        "reply_delay_max": 5.0, // 随机延迟回复的最大时间
+        "cooldown_seconds": 60, // 同一联系人冷却时间
+        "enable_cooldown": true // 是否启用冷却时间
+    },
+    "blacklist": {
+        "enabled": false,
+        "wxids": [],
+        "nicknames": []
+    },
+    "whitelist": {
+        "enabled": false,
+        "wxids": [],
+        "nicknames": []
+    },
+    "logging": {
+        "enabled": true,
+        "log_file": "logs/wechat_auto_reply.log",
+        "log_level": "INFO"
+    }
+}
+
