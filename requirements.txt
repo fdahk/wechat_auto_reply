@@ -1,0 +1,7 @@
+# 微信自动回复依赖
+# WeChatFerry - 微信Hook库
+wcferry>=39.3.0
+
+# 日志格式化输出
+loguru>=0.7.0
+
